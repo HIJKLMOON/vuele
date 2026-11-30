@@ -1,0 +1,22 @@
+/*
+ * 样式入口（main.ts 引入）。
+ *
+ * 声明顺序即优先级，后面的层覆盖前面的层：
+ *   reset     归零，不含任何视觉设计
+ *   tokens    设计令牌：颜色 / 字号 / 间距 / 圆角 / 阴影 / 层级
+ *   base      元素级默认排版（html、h1、p、code…）
+ *   components 全局组件样式（目前为空，留给跨 feature 的通用组件）
+ *   utilities 工具类，统一 u- 前缀
+ *   vendor    第三方库覆盖，优先级最高
+ *
+ * 注意：组件的 <style> / *.module.css 不在这套层里，
+ * 未分层样式的优先级永远高于所有层，因此组件样式天然能覆盖上面的基础样式。
+ */
+@layer reset, tokens, base, components, utilities, vendor;
+
+@import "./reset.css" layer(reset);
+@import "./tokens/index.css" layer(tokens);
+@import "./themes/dark.css" layer(tokens);
+@import "./base.css" layer(base);
+@import "./utilities.css" layer(utilities);
+@import "./vendor/third-party.css" layer(vendor);

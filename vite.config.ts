@@ -8,16 +8,15 @@ export default defineConfig({
 
   // 2. 开发服务器配置
   server: {
-    host: "0.0.0.0", // 局域网可访问
-    port: 33301, // 自定义端口
-    open: true, // 启动后自动打开浏览器
-    strictPort: true, // 端口被占用时直接报错
+    host: "0.0.0.0",
+    port: 33301,
+    open: true,
+    strictPort: true,
     proxy: {
-      // 接口代理（解决跨域）
       "/api": {
-        target: "http://localhost:3000", // 后端接口地址
-        changeOrigin: true, // 开启跨域
-        rewrite: (path) => path.replace(/^\/api/, ""), // 移除/api前缀
+        target: "http://localhost:8080",
+        changeOrigin: true,
+        rewrite: (path) => path.replace(/^\/api/, ""),
       },
     },
   },

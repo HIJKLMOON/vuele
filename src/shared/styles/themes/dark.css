@@ -1,0 +1,28 @@
+/*
+ * 深色主题：只覆盖语义色和阴影，尺寸 / 间距 / 字体保持与浅色一致。
+ * 由系统偏好触发；若以后要手动切换，把选择器换成 :root[data-theme="dark"] 即可。
+ */
+@media (prefers-color-scheme: dark) {
+  :root {
+    color-scheme: dark;
+
+    --bg: #16171d;
+    --bg-subtle: #1f2028;
+    --surface: #1f2028;
+    --text: #9ca3af;
+    --text-h: #f3f4f6;
+    --border: #2e303a;
+    --code-bg: #1f2028;
+    --accent: #c084fc;
+    --accent-bg: rgba(192, 132, 252, 0.15);
+    --accent-border: rgba(192, 132, 252, 0.5);
+    --social-bg: rgba(47, 48, 58, 0.5);
+    --danger: #ff6369;
+    --success: #3dd68c;
+    --warning: #ffc53d;
+
+    --shadow-sm: rgba(0, 0, 0, 0.3) 0 1px 2px 0;
+    --shadow:
+      rgba(0, 0, 0, 0.4) 0 10px 15px -3px, rgba(0, 0, 0, 0.25) 0 4px 6px -2px;
+  }
+}

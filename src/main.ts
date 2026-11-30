@@ -1,6 +1,6 @@
 import { createApp } from "vue";
-import "@/styles/style.css";
+import "@/shared/styles/index.css";
 import App from "@/App.vue";
-import router from "@/router";
+import router from "@/shared/router";
 
 createApp(App).use(router).mount("#app");

@@ -1,0 +1,25 @@
+/*
+ * 工具类：刻意保持极简，统一 u- 前缀避免与组件类名冲突。
+ * 复杂样式请写在组件 <style> 或 *.module.css 里，不要往这里堆。
+ */
+.u-visually-hidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  margin: -1px;
+  padding: 0;
+  overflow: hidden;
+  white-space: nowrap;
+  border: 0;
+  clip-path: inset(50%);
+}
+
+.u-truncate {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.u-mono {
+  font-family: var(--mono);
+}

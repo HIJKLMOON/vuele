@@ -1,7 +1,14 @@
 import { createRouter, createWebHistory } from "vue-router";
-import DefaultLayout from "@/layouts/DefaultLayout.vue";
+import DefaultLayout from "@/shared/layouts/DefaultLayout.vue";
 import NotFound from "@/shared/ui/NotFound.vue";
 
+declare module "vue-router" {
+  interface RouteMeta {
+    title?: string;
+  }
+}
+
+/** 路由字典 */
 const routes = [
   {
     path: "/",
@@ -11,13 +18,13 @@ const routes = [
       {
         path: "book",
         name: "book",
-        component: () => import("@/features/book/components/HelloWorld.vue"),
+        component: () => import("@/features/book/Book.vue"),
         meta: { title: "book" },
       },
       {
         path: "setting",
         name: "setting",
-        component: () => import("@/features/setting/components/Setting.vue"),
+        component: () => import("@/features/setting/Setting.vue"),
         meta: { title: "setting" },
       },
     ],
@@ -25,7 +32,7 @@ const routes = [
   {
     path: "/dashboard",
     name: "dashboard",
-    compoent: () => import("@/features/dashboard/components/Dashboard.vue"),
+    component: () => import("@/features/dashboard/views/Dashboard.vue"),
   },
   {
     path: "/:pathMatch(.*)*",
@@ -40,7 +47,7 @@ const router = createRouter({
 });
 
 router.afterEach((to) => {
-  document.title = to.meta.title;
+  document.title = to.meta.title ?? "VueLe";
 });
 
 export default router;

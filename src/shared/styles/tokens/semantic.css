@@ -1,0 +1,43 @@
+/*
+ * 语义令牌（semantic）
+ *
+ * 组件只认这一层：写 --bg / --text / --accent，不写裸色值。
+ * 深色主题在 themes/dark.css 覆写同名变量，组件无需感知主题。
+ * 这里的值都是「浅色」默认值。
+ */
+:root {
+  color-scheme: light dark;
+
+  --sans: var(--font-sans);
+  --heading: var(--font-heading);
+  --mono: var(--font-mono);
+
+  /* ---------- 背景 ---------- */
+  --bg: #fff;
+  --bg-subtle: #f4f3ec;
+  --surface: #fff;
+  --social-bg: rgba(244, 243, 236, 0.5);
+
+  /* ---------- 文本 ---------- */
+  --text: #6b6375;
+  --text-h: #08060d;
+
+  /* ---------- 描边 / 代码块 ---------- */
+  --border: #a6acda;
+  --code-bg: #efefef;
+
+  /* ---------- 主色 ---------- */
+  --accent: #f03473;
+  --accent-border: #ffac80;
+  --accent-bg: #f2e6ce;
+
+  /* ---------- 状态色 ---------- */
+  --danger: #e5484d;
+  --success: #30a46c;
+  --warning: #ffb224;
+
+  /* ---------- 阴影 ---------- */
+  --shadow-sm: rgba(0, 0, 0, 0.05) 0 1px 2px 0;
+  --shadow:
+    rgba(0, 0, 0, 0.1) 0 10px 15px -3px, rgba(0, 0, 0, 0.05) 0 4px 6px -2px;
+}

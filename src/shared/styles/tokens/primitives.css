@@ -1,0 +1,57 @@
+/*
+ * 原始令牌（primitives）
+ *
+ * 与主题无关的原子值：字体、字号、间距、圆角、动效、层级。
+ * 只定义变量，不写任何会命中元素的样式（元素级排版在 base.css）。
+ */
+:root {
+  /* ---------- 字体族 ---------- */
+  --font-sans: system-ui, "Segoe UI", Roboto, sans-serif;
+  --font-heading: system-ui, "Segoe UI", Roboto, sans-serif;
+  --font-mono: ui-monospace, Consolas, monospace;
+
+  /* ---------- 字号 ---------- */
+  --font-size-xs: 12px;
+  --font-size-sm: 14px;
+  --font-size-base: 16px;
+  --font-size-md: 18px;
+  --font-size-lg: 24px;
+  --font-size-xl: 56px;
+
+  /* ---------- 行高 / 字距 ---------- */
+  --line-height-tight: 118%;
+  --line-height-normal: 145%;
+  --line-height-relaxed: 1.7;
+
+  --letter-spacing-tight: -0.24px;
+  --letter-spacing-normal: 0.18px;
+
+  /* ---------- 间距（4px 基准） ---------- */
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-5: 20px;
+  --space-6: 24px;
+  --space-8: 32px;
+
+  /* ---------- 圆角 ---------- */
+  --radius-sm: 4px;
+  --radius-md: 6px;
+  --radius-lg: 8px;
+  --radius-xl: 10px;
+  --radius-full: 999px;
+
+  /* ---------- 动效 ---------- */
+  --duration-fast: 0.15s;
+  --duration-normal: 0.2s;
+  --duration-slow: 0.3s;
+  --ease-standard: cubic-bezier(0.4, 0, 0.2, 1);
+
+  /* ---------- 层级 ---------- */
+  --z-base: 0;
+  --z-sticky: 10;
+  --z-dropdown: 100;
+  --z-overlay: 1000;
+  --z-toast: 2000;
+}
