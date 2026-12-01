@@ -9,9 +9,10 @@ export default defineConfig({
   // 2. 开发服务器配置
   server: {
     host: "0.0.0.0",
-    port: 33301,
-    open: true,
+    port: 55555,
+    // open: true,
     strictPort: true,
+    hmr: { clientPort: 80 },
     proxy: {
       "/api": {
         target: "http://localhost:8080",
